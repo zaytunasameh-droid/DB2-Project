@@ -1,0 +1,53 @@
+;;; 
+Export: Release 11.2.0.2.0 - Production on Fri Dec 25 02:43:51 2026
+
+Copyright (c) 1982, 2009, Oracle and/or its affiliates.  All rights reserved.
+;;; 
+Connected to: Oracle Database 11g Express Edition Release 11.2.0.2.0 - 64bit Production
+Starting "SYSTEM"."SYS_EXPORT_SCHEMA_01":  system/********@XE schemas=homeworku directory=hw_backup dumpfile=homeworku.dmp logfile=homeworku_backup.log reuse_dumpfiles=y 
+Estimate in progress using BLOCKS method...
+Processing object type SCHEMA_EXPORT/TABLE/TABLE_DATA
+Total estimation using BLOCKS method: 5.875 MB
+Processing object type SCHEMA_EXPORT/USER
+Processing object type SCHEMA_EXPORT/SYSTEM_GRANT
+Processing object type SCHEMA_EXPORT/ROLE_GRANT
+Processing object type SCHEMA_EXPORT/DEFAULT_ROLE
+Processing object type SCHEMA_EXPORT/TABLESPACE_QUOTA
+Processing object type SCHEMA_EXPORT/PRE_SCHEMA/PROCACT_SCHEMA
+Processing object type SCHEMA_EXPORT/SYNONYM/SYNONYM
+Processing object type SCHEMA_EXPORT/TYPE/TYPE_SPEC
+Processing object type SCHEMA_EXPORT/SEQUENCE/SEQUENCE
+Processing object type SCHEMA_EXPORT/TABLE/TABLE
+Processing object type SCHEMA_EXPORT/TABLE/INDEX/INDEX
+Processing object type SCHEMA_EXPORT/TABLE/CONSTRAINT/CONSTRAINT
+Processing object type SCHEMA_EXPORT/TABLE/INDEX/STATISTICS/INDEX_STATISTICS
+Processing object type SCHEMA_EXPORT/PACKAGE/PACKAGE_SPEC
+Processing object type SCHEMA_EXPORT/FUNCTION/FUNCTION
+Processing object type SCHEMA_EXPORT/PROCEDURE/PROCEDURE
+Processing object type SCHEMA_EXPORT/PACKAGE/COMPILE_PACKAGE/PACKAGE_SPEC/ALTER_PACKAGE_SPEC
+Processing object type SCHEMA_EXPORT/FUNCTION/ALTER_FUNCTION
+Processing object type SCHEMA_EXPORT/PROCEDURE/ALTER_PROCEDURE
+Processing object type SCHEMA_EXPORT/VIEW/VIEW
+Processing object type SCHEMA_EXPORT/PACKAGE/PACKAGE_BODY
+Processing object type SCHEMA_EXPORT/TYPE/TYPE_BODY
+Processing object type SCHEMA_EXPORT/TABLE/CONSTRAINT/REF_CONSTRAINT
+Processing object type SCHEMA_EXPORT/TABLE/TRIGGER
+Processing object type SCHEMA_EXPORT/VIEW/TRIGGER
+Processing object type SCHEMA_EXPORT/TABLE/STATISTICS/TABLE_STATISTICS
+. . exported "HOMEWORKU"."LOAN_PAYMENT"                  3.912 MB  100008 rows
+. . exported "HOMEWORKU"."CUSTOMER"                      106.0 KB    2005 rows
+. . exported "HOMEWORKU"."ACCOUNT"                       83.44 KB    2006 rows
+. . exported "HOMEWORKU"."LOAN"                          81.83 KB    2004 rows
+. . exported "HOMEWORKU"."AUDIT_LOG"                     9.984 KB       8 rows
+. . exported "HOMEWORKU"."BRANCH"                        6.304 KB       3 rows
+. . exported "HOMEWORKU"."CARD"                          8.468 KB       4 rows
+. . exported "HOMEWORKU"."CUSTOMER_ACCOUNT"              35.22 KB    2007 rows
+. . exported "HOMEWORKU"."EMPLOYEE"                      6.742 KB       4 rows
+. . exported "HOMEWORKU"."EXTERNAL_CUSTOMER"             7.164 KB       2 rows
+. . exported "HOMEWORKU"."TRANSACTIONS"                  9.226 KB      11 rows
+. . exported "HOMEWORKU"."PLJSON_TESTSUITE"                  0 KB       0 rows
+Master table "SYSTEM"."SYS_EXPORT_SCHEMA_01" successfully loaded/unloaded
+******************************************************************************
+Dump file set for SYSTEM.SYS_EXPORT_SCHEMA_01 is:
+  C:\USERS\LAPTOP SYRIA\DESKTOP\DB2 PROJECT\BACKUP\HOMEWORKU.DMP
+Job "SYSTEM"."SYS_EXPORT_SCHEMA_01" successfully completed at 02:44:21
