@@ -1,0 +1,41 @@
+Microsoft Windows [Version 10.0.26300.10251]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Windows\System32>sqlplus / as sysdba
+
+SQL*Plus: Release 11.2.0.2.0 Production on Thu Dec 24 16:12:37 2026
+
+Copyright (c) 1982, 2014, Oracle.  All rights reserved.
+
+
+Connected to:
+Oracle Database 11g Express Edition Release 11.2.0.2.0 - 64bit Production
+
+SQL> SHUTDOWN IMMEDIATE;
+Database closed.
+Database dismounted.
+ORACLE instance shut down.
+SQL> STARTUP MOUNT;
+ORACLE instance started.
+
+Total System Global Area 1068937216 bytes
+Fixed Size                  2260048 bytes
+Variable Size             746587056 bytes
+Database Buffers          314572800 bytes
+Redo Buffers                5517312 bytes
+Database mounted.
+SQL> SELECT name, status FROM v$controlfile;
+
+NAME
+--------------------------------------------------------------------------------
+STATUS
+-------
+D:\ORACLE\APP\ORACLE\ORADATA\XE\CONTROL.DBF
+
+
+
+SQL> ALTER DATABASE OPEN;
+
+Database altered.
+
+SQL>
