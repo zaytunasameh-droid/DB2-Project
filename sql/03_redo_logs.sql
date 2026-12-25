@@ -7,5 +7,3 @@ SELECT group#, member FROM v$logfile ORDER BY group#;
 
 ALTER SYSTEM SWITCH LOGFILE;
 
-SELECT group#, sequence#, bytes/1024/1024 AS size_mb, members, status
-FROM v$log ORDER BY group#;

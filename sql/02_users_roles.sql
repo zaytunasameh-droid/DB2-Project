@@ -40,3 +40,6 @@ SELECT index_name, table_owner, table_name FROM user_indexes;
 
 -- negative test: must fail with ORA-01031
 CREATE VIEW test_v AS SELECT * FROM dual;
+
+SELECT * FROM role_sys_privs WHERE role = 'HOMEWORKROLE';
+SELECT * FROM role_tab_privs WHERE role = 'HOMEWORKROLE';
