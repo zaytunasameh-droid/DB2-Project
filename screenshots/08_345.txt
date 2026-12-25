@@ -1,0 +1,63 @@
+Trigger TRG_CARD_CHECK compiled
+Trigger TRG_LOAN_PAYMENT compiled
+View V_CUSTOMER_LOAN_PAYMENTS created.
+Trigger TRG_VIEW_PAYMENT compiled
+
+1 row inserted.
+
+Error starting at line : 106 in command -
+INSERT INTO Transactions (Transaction_Type, Amount, Sender_Account_ID, Card_ID)
+VALUES ('WITHDRAWAL', 50, 103, 3)
+Error report -
+ORA-20011: Card is not active
+ORA-06512: at "HOMEWORKU.TRG_CARD_CHECK", line 14
+ORA-04088: error during execution of trigger 'HOMEWORKU.TRG_CARD_CHECK'
+
+Error starting at line : 108 in command -
+INSERT INTO Transactions (Transaction_Type, Amount, Sender_Account_ID, Card_ID)
+VALUES ('WITHDRAWAL', 50, 105, 4)
+Error report -
+ORA-20012: Card expired
+ORA-06512: at "HOMEWORKU.TRG_CARD_CHECK", line 11
+ORA-04088: error during execution of trigger 'HOMEWORKU.TRG_CARD_CHECK'
+
+Error starting at line : 110 in command -
+INSERT INTO Transactions (Transaction_Type, Amount, Sender_Account_ID, Card_ID)
+VALUES ('WITHDRAWAL', 50, 101, 2)
+Error report -
+ORA-20013: Card does not match account
+ORA-06512: at "HOMEWORKU.TRG_CARD_CHECK", line 17
+ORA-04088: error during execution of trigger 'HOMEWORKU.TRG_CARD_CHECK'
+
+Rollback complete.
+1 row inserted.
+1 row inserted.
+
+Error starting at line : 123 in command -
+INSERT INTO v_customer_loan_payments (Loan_ID, Account_ID, Payment_Amount)
+VALUES (1, 101, 999999)
+Error report -
+ORA-20024: Payment exceeds remaining balance
+ORA-06512: at "HOMEWORKU.TRG_LOAN_PAYMENT", line 31
+ORA-04088: error during execution of trigger 'HOMEWORKU.TRG_LOAN_PAYMENT'
+ORA-06512: at "HOMEWORKU.TRG_VIEW_PAYMENT", line 7
+ORA-04088: error during execution of trigger 'HOMEWORKU.TRG_VIEW_PAYMENT'
+
+Commit complete.
+
+   LOAN_ID PAYMENT_ID PAYMENT_AMOUNT REMAINING_BALANCE PAYMENT_ST
+---------- ---------- -------------- ----------------- ----------
+         1       1000           1000              9000 PAID
+         1       1001           1000              8000 LATE
+         1       1006           1000              7000 PAID
+         2       1002           2000             18000 PAID
+         2       1003           2000             16000 LATE
+         2       1004           2000             14000 LATE
+         2       1007           2000             12000 PAID
+
+7 rows selected.
+
+ACCOUNT_ID    BALANCE
+---------- ----------
+       101      23500
+       102      13500
